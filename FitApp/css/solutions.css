@@ -25,3 +25,8 @@
 .stats-container .stats-grid:last-child .stat-label{
     color: white;
 }
+
+.stats-grid:hover {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.94);
+    transform: translateY(-5px)
+}
