@@ -93,3 +93,23 @@ a:hover{
     color: blue;
     background-color: #160752;
 }
+
+.quote-box::before{
+    position: absolute;
+    content:"''";
+    translate: -210px;
+    font-size: large;
+    color: rgba(255, 255, 255, 0.821);
+}
+
+.quote-box::after{
+    position: absolute;
+    content:"''";
+    translate: 120px;
+    margin-top: -20px;
+    font-size: large;
+    color: rgba(255, 255, 255, 0.821);
+    
+}
+
+
