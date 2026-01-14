@@ -88,3 +88,8 @@ input, select:focus{
     font-weight: 600;
     color: rgb(255, 255, 255);
 }
+
+a:hover{
+    color: blue;
+    background-color: #160752;
+}
