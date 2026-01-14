@@ -30,3 +30,8 @@
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.94);
     transform: translateY(-5px)
 }
+
+.workout-plan:nth-child(3){
+    background-color: #fff8ba;
+    border-left: 6px solid #f39c12;
+}
