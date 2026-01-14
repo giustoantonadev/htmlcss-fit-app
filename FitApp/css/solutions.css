@@ -40,3 +40,17 @@
 .exercise-item:last-child{
     border-left: 6px solid #2fcc72;
 }
+
+.exercise-item:nth-child(2) .exercise-name,
+.exercise-item:nth-child(4) .exercise-name{
+    position: relative;
+    margin-top: 16px;
+}
+
+.exercise-item:nth-child(2) .exercise-name::before,
+.exercise-item:nth-child(4) .exercise-name::before{
+    content: "⚡";
+    position: absolute;
+    top: -20px;
+}
+    
