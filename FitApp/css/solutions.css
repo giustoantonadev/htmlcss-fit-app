@@ -1,0 +1,14 @@
+.stats-container .stats-grid:first-child
+.stat-number{
+    position: relative;
+    display: inline-block;
+    padding-top: 40px;
+}
+
+.stats-container .stats-grid:first-child .stat-number::before{
+    content: "🔥";
+    position: absolute;
+    top: -10%;
+    right: 20%;
+    font-size: 30px;
+}
