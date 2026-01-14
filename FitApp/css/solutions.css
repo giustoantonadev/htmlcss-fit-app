@@ -53,4 +53,10 @@
     position: absolute;
     top: -20px;
 }
-    
+
+input, select:focus{
+    border: 1px solid #3b2885;
+    box-shadow: #3b2885;
+    transition: border-color 0,5s ease, box-shadow 0.5s ease;
+}
+
