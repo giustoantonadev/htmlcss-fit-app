@@ -60,3 +60,11 @@ input, select:focus{
     transition: border-color 0,5s ease, box-shadow 0.5s ease;
 }
 
+.save-btn{
+    background-color: #2fcc72;
+}
+
+.save-btn:hover{
+    transform: translateY(2px);
+    box-shadow: blue;
+}
