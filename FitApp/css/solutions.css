@@ -68,3 +68,23 @@ input, select:focus{
     transform: translateY(2px);
     box-shadow: blue;
 }
+
+.progress-section{
+    position: relative;
+}
+
+.progress-bar{
+    background-color: #7b6ead;
+    padding-top: 2rem;
+    margin-top: 5px;
+    position: relative;
+}
+
+.progress-text{
+    position: absolute;
+    top: 55px;
+    left: 35%;
+    transform: translateX(-50%);
+    font-weight: 600;
+    color: rgb(255, 255, 255);
+}
