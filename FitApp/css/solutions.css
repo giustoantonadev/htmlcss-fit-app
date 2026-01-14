@@ -5,10 +5,23 @@
     padding-top: 40px;
 }
 
-.stats-container .stats-grid:first-child .stat-number::before{
+.stats-container .stats-grid:first-child 
+.stat-number::before{
     content: "🔥";
     position: absolute;
     top: -10%;
     right: 20%;
     font-size: 30px;
+}
+
+.stats-container .stats-grid:last-child{
+    background-color: #705ebd;
+}
+
+.stats-container .stats-grid:last-child .stat-number{
+    color: white;
+}
+
+.stats-container .stats-grid:last-child .stat-label{
+    color: white;
 }
