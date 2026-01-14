@@ -35,3 +35,8 @@
     background-color: #fff8ba;
     border-left: 6px solid #f39c12;
 }
+
+.exercise-item:first-child,
+.exercise-item:last-child{
+    border-left: 6px solid #2fcc72;
+}
